@@ -233,7 +233,7 @@ export default function({
         });
     }
 
-    $('#ucpmenu a[href$="CODE=50"] + br').after(' Â· <a href="/index.php?act=UserCP&CODE=26&scheduled">View Scheduled Posts</a>');
+    $('#ucpmenu a[href$="CODE=50"] + br').after(' &middot; <a href="/index.php?act=UserCP&CODE=26&scheduled">View Scheduled Posts</a>');
 
     if (location.href.includes('&scheduled')) {
         $('#ucpcontent *:not(div.maintitle)').hide();
