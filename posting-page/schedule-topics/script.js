@@ -36,7 +36,7 @@ $(function() {
     }
 
     function cancelConfirm() {
-        $('#post-topic input.cancel, #scheduled-topics td.cancel a').click(function() {
+        $('#post-topic input.cancel:not(.confirm), #scheduled-topics td.cancel a').click(function() {
             let $this = $(this);
             $body.append(
                 '<div id="cancel-topic" class="tableborder queue-popup"><div class="row2">Are you sure you want to discard this topic?<br><br><input type="button" value="Yes" class="forminput cancel"> <input type="button" value="Cancel" class="forminput cancel"></div></div>'
@@ -166,7 +166,7 @@ $(function() {
         $body.append(
             '<div id="post-topic" data-id="' + eid + '" class="tableborder queue-popup"><div class="row2">Would you like to post the topic you have scheduled for today, "' +
             title +
-            '"?<br><br><input type="button" value="Yes" class="forminput cancel"> <input type="button" value="Cancel" class="forminput cancel"></div></div>'
+            '"?<br><br><input type="button" value="Yes" class="confirm forminput cancel"> <input type="button" value="Cancel" class="forminput cancel"></div></div>'
         );
 
         $('#post-topic input[value="Yes"]').click(function() {
