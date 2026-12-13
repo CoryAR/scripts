@@ -21,7 +21,7 @@ export default function init({
         likesExists = 0;
         const pID = $(this).parents('.post-row-whole').find('.pid').text();
         const $this = $(this);
-        const pos = $(this).offset();
+        const pos = $(this).position();
 
         $.get('/index.php?act=Search&q="' + pID + '-Likes"&f=' + likesFID + '&u=&rt=topics', function(sData) {
             $.get($('a', sData).attr('href'), function(nSData) {
@@ -54,7 +54,7 @@ export default function init({
 
     $('.like').one('click', function() {
         const pID = $(this).parents('.post-row-whole').find('.pid').text();
-        const pos = $(this).offset();
+        const pos = $(this).position();
         const $this = $(this);
 
         if (likesExists === 1) {
