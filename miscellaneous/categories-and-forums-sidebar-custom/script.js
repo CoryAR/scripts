@@ -98,7 +98,7 @@ export default function init({
         });
 
         navBar.find("ul ul ul:empty").remove();
-        navBar.find("ul ul ul a").prepend("· ");
+        navBar.find("ul ul ul a").prepend("&middot; ");
 
         if ($("#sidebar").height() > $(window).height()) {
             $("#sidebar").css({
